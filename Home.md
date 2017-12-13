@@ -45,7 +45,7 @@ C
 1. 下記URLへアクセスします。
     * https://github.com/sitoolkit/self-learning-jsf
 1. 画面右上の「**Download ZIP**」ボタンをクリックし、研修用プロジェクトをZip形式でダウンロードします。  
-![download-zip-button](img/準備/download-zip-button.png)
+![download-zip-button](https://github.com/sitoolkit/self-learning-jsf/wiki/img/準備/download-zip-button.png)
 1. 「**ファイル**」メニュー＞「**インポート**」をクリックします。  
 ![open-import-dialogue](img/準備/open-import-dialogue.png)
 1. 「**既存プロジェクトをワークスペースへ**」を選択し、「**次へ**」ボタンをクリックします。  
