@@ -45,20 +45,20 @@ C
 1. 下記URLへアクセスします。
     * https://github.com/sitoolkit/self-learning-jsf
 1. 画面右上の「**Download ZIP**」ボタンをクリックし、研修用プロジェクトをZip形式でダウンロードします。  
-![download-zip-button](https://github.com/sitoolkit/self-learning-jsf.wiki/img/Home/download-zip-button.png)
+![download-zip-button](img/Home/download-zip-button.png)
 1. 「**ファイル**」メニュー＞「**インポート**」をクリックします。  
 ![open-import-dialogue](img/Home/open-import-dialogue.png)
 1. 「**既存プロジェクトをワークスペースへ**」を選択し、「**次へ**」ボタンをクリックします。  
-![open-existing-project-import](img/準備/open-existing-project-import.png)
+![open-existing-project-import](img/Home/open-existing-project-import.png)
 1. 「**アーカイブ・ファイルの選択**」を選択し、1でダウンロードしたZipファイルを指定します。「**プロジェクト**」ペイン内でインポート対象のプロジェクトにチェックが入っていることを確認し、「**完了**」ボタンをクリックします。  
-![select-existing-project](img/準備/select-existing-project.png)
+![select-existing-project](img/Home/select-existing-project.png)
 
 ## APサーバーの起動
 
 1. プロジェクトフォルダ右クリック＞「**実行**」＞「**Maven ビルド(8)**」をクリックします。  
-![open-running-configuration-no-shortcut-key](img/準備/open-running-configuration-no-shortcut-key.png)
+![open-running-configuration-no-shortcut-key](img/Home/open-running-configuration-no-shortcut-key.png)
 1. 「**構成の選択**」ダイアログで、「**myproject_00_was-liberty-run : package liberty:run-server**」を選択し、「**OK**」ボタンをクリックします。  
-![running-configuration](img/準備/running-configuration.png)
+![running-configuration](img/Home/running-configuration.png)
 
 また、ショートカットキーを使って起動構成を選択することにより、APサーバーの起動・停止操作に、素早くアクセスできます。
 操作方法については[「Eclipseの便利な使い方（起動構成を素早く実行する）」](http://monodev2.cloudapp.net/gitbucket/monocrea/self-learning-jsf/wiki/Eclipse%E3%81%AE%E4%BE%BF%E5%88%A9%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9)を参照してください。
@@ -96,7 +96,7 @@ C
 #### Webアプリケーションの動作確認
 
 APサーバーが起動した状態でWebアプリケーションのURL http://localhost:8080/ へアクセスします。この時点では、以下の画面が出力されればOKです。  
-![check-web-application](img/準備/check-web-application.png)
+![check-web-application](img/Home/check-web-application.png)
 
 
 #### 【補足】APサーバーの停止

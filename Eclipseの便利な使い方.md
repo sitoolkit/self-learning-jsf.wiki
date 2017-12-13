@@ -4,9 +4,9 @@
 
 1. 「**プロジェクト・エクスプローラー**」ビュー、または「**パッケージ・エクスプローラー**」ビューでプロジェクトフォルダを選択した状態で、ショートカットキー「**Alt + Shift + X**」をタイプします。画面右下に実行構成を選択する黄色いダイアログが表示されたら「**M**」キーをタイプします。  
 
-    ![select-project-on-project-explorer_win10](img/準備/select-project-on-project-explorer_win10.png)
+    ![select-project-on-project-explorer_win10](img/Home/select-project-on-project-explorer_win10.png)
     **⇒**
-    ![run-maven-build_win10.png](img/準備/run-maven-build_win10.png)
+    ![run-maven-build_win10.png](img/Home/run-maven-build_win10.png)
 
 1. 「**構成の選択**」ダイアログが表示されるので、実行したい起動構成を選択し、「**Enter**」キーをタイプします。
 
@@ -19,14 +19,14 @@
 
 1. フィールドの宣言を記載した後、ショートカットキー「**Alt + Shift + S**」をタイプします。クイックメニューが表示されたら「**R**」キーをタイプします。
 
-    ![generate_getter0.png](img/Eclipseの便利な使い方/generate_getter0.png)
+    ![generate_getter0.png](img/Eclipse/generate_getter0.png)
     **⇒**
-    ![generate_getter1.png](img/Eclipseの便利な使い方/generate_getter1.png)
+    ![generate_getter1.png](img/Eclipse/generate_getter1.png)
 
 1. 「getterおよびsetterの選択」ダイアログが表示されたら、「**↓**」「**↑**」キーをタイプしフィールドを選択、「**Space**」キーをタイプしチェックボックスにチェックを入れます。
     * getterのみ、またはsetterのみを生成したい場合は、「**→**」キーにてフィールドのリストを開き、「**getXXX()**」「**setXXX(XXX)**」チェックボックスにチェックを入れます。  
 
-    ![generate_getter2.png](img/Eclipseの便利な使い方/generate_getter2.png)
+    ![generate_getter2.png](img/Eclipse/generate_getter2.png)
 
 1. チェックボックスへの入力が完了後「**Enter**」キーをタイプします。
 
@@ -39,12 +39,12 @@
 
 1. フィールドの宣言を記載した後、ショートカットキー「**Alt + Shift + S**」をタイプします。クイックメニューが表示されたら「**O**」キーをタイプします。
 
-    ![generate_getter0.png](img/Eclipseの便利な使い方/generate_getter0.png)
+    ![generate_getter0.png](img/Eclipse/generate_getter0.png)
     **⇒**
-    ![generate_constructor1.png](img/Eclipseの便利な使い方/generate_constructor1.png)
+    ![generate_constructor1.png](img/Eclipse/generate_constructor1.png)
 
 1. 「初期化するフィールド選択」のチェックボックスにチェックが入っていることを確認し「**Enter**」キーをタイプします。
 
-    ![generate_constructor2.png](img/Eclipseの便利な使い方/generate_constructor2.png)
+    ![generate_constructor2.png](img/Eclipse/generate_constructor2.png)
 
 
