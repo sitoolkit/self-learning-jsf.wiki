@@ -61,7 +61,7 @@ C
 ![running-configuration](img/Home/running-configuration.png)
 
 また、ショートカットキーを使って起動構成を選択することにより、APサーバーの起動・停止操作に、素早くアクセスできます。
-操作方法については[「Eclipseの便利な使い方（起動構成を素早く実行する）」](http://monodev2.cloudapp.net/gitbucket/monocrea/self-learning-jsf/wiki/Eclipse%E3%81%AE%E4%BE%BF%E5%88%A9%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9)を参照してください。
+操作方法については[「Eclipseの便利な使い方（起動構成を素早く実行する）」](https://github.com/sitoolkit/self-learning-jsf/wiki/Eclipse%E3%81%AE%E4%BE%BF%E5%88%A9%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9)を参照してください。
 
 上記を実行すると、Webアーカイブの生成、APサーバー(WebSphere Liverty)のインストール、サーバーインスタンスの起動が行われます。
 以下のようなログが確認できればOKです。  
