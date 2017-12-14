@@ -1,8 +1,8 @@
-ここではJSF研修の事前準備として、JSFを用いたWebアプリケーション開発ができる開発環境の構築、本研修で使用するプロジェクトのインポートを実施します。
+ここでは独習JSFの事前準備として、JSFを用いたWebアプリケーション開発ができる開発環境の構築、本独習で使用するプロジェクトのインポートを実施します。
 作業内容は以下の通りです。
 
 * Eclipseインストール
-* JSF研修用プロジェクトのインポート
+* 独習JSF用プロジェクトのインポート
 * APサーバーの起動
 
 ## Eclipseインストール
@@ -38,13 +38,13 @@ C
       └─tomcat
 ```
 
-## JSF研修用プロジェクトのインポート
+## 独習JSF用プロジェクトのインポート
 
-本研修で使用するプロジェクトをダウンロードし、Eclipse上にインポートします。
+本独習で使用するプロジェクトをダウンロードし、Eclipse上にインポートします。
 
 1. 下記URLへアクセスします。
     * https://github.com/sitoolkit/self-learning-jsf
-1. 画面右上の「**Download ZIP**」ボタンをクリックし、研修用プロジェクトをZip形式でダウンロードします。  
+1. 画面右上の「**Download ZIP**」ボタンをクリックし、独習用プロジェクトをZip形式でダウンロードします。  
 ![download-zip-button](img/Home/download-zip-button.png)
 1. 「**ファイル**」メニュー＞「**インポート**」をクリックします。  
 ![open-import-dialogue](img/Home/open-import-dialogue.png)
